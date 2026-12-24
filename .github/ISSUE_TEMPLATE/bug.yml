@@ -1,0 +1,46 @@
+name: Bug
+description: Something in ArgoForge does not work as it should
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public: no keys, e-mail addresses or private code. Look at pictures for them too."
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report from the app
+      description: In ArgoForge open Settings, then About, press "Report a problem", read the report and paste it here. It has the versions and no text of your chats.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions of ArgoForge and macOS
+      description: Not needed if you pasted the report.
+      placeholder: "ArgoForge 0.4.0, macOS 15.2"
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent?
+      options:
+        - Claude Code
+        - Codex
+        - Another model
+        - Not about an agent

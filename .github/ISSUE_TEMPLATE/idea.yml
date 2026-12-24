@@ -1,0 +1,34 @@
+name: Idea
+description: Something you want ArgoForge to do, or to do better
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public: no keys, e-mail addresses or private code."
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      description: The task or the difficulty, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: What the app should do. A sketch or a picture is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you manage today?
+      description: A way round it, or another tool that does it well.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before you send
+      options:
+        - label: I searched the issues and did not find this idea.
+          required: true
